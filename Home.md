@@ -1,1 +1,5 @@
-Welcome to the fllzaki wiki!
+Kalendārais plāns
+
+[Pamatvērtības](http://fll.robotiem.lv/pamatvertibas)
+
+Video no Youtube
