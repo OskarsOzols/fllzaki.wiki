@@ -1,4 +1,0 @@
-Jāizdomā prezentācijas tēma
-Tērpi
-Uzvedums
-Mēģinājumi
