@@ -6,6 +6,8 @@ Programmētāji:
 
 Inženieri: 
 
+Mantzinis: 
+
 Projekts:
 
 Vērtību turētājs:
