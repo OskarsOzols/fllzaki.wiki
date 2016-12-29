@@ -1,0 +1,1 @@
+Instalēt Lego MindMasters programmatūru uz portatīvajiem datoriem => informātikas skolotājai
