@@ -1,0 +1,1 @@
+Vēl nav jautājumu
