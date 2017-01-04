@@ -2,3 +2,6 @@
 - [ ] Galda rāmis => darbmācības skolotājs
 - [ ] Pamatvērtību plakāts => visa komanda
 - [ ] Lomu sadale 
+- [ ] Komandas nosaukums
+- [ ] Komandas reģistrācija Latvijas līgā
+- [ ] Dalībniekiem izveidoti GitHub konti
