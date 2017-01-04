@@ -14,5 +14,5 @@ Vērtību turētājs:
 
 Tērpi/dizains: 
 
-Video:
+Video/pieraksti/foto:
 
