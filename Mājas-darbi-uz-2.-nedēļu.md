@@ -2,7 +2,7 @@ Katrs piedāvā komandas nosaukumu.
 
 GitHub konts (e-pasts, login, parole). Vēl Sergejam jāuztaisa.
 
-Sergejs atsūta pieteikumu pulciņam un iemeslu, kāpēc grib piedalīties.
+Sergejs un Ričards atsūta pieteikumu pulciņam un iemeslu, kāpēc grib piedalīties.
 
 Oskaram jāsaprot, kāpēc Collaborators nevar labot wiki lapas.
 
