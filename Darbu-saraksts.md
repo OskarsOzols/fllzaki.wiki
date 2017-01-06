@@ -1,4 +1,4 @@
-- [ ] Instalēt Lego MindMasters programmatūru uz portatīvajiem datoriem => informātikas skolotājai
+- [x] Instalēt Lego MindMasters programmatūru uz portatīvajiem datoriem => informātikas skolotājai
 - [ ] Galda rāmis => darbmācības skolotājs
 - [ ] Pamatvērtību plakāts => visa komanda
 - [ ] Lomu sadale 
