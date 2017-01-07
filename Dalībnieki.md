@@ -3,4 +3,5 @@
 * Laimis Malatkovskis
 * Eduards Żeiris
 * Gustavs Kulvelis
+* Arvils Mertens
 * Oskars Ozols
