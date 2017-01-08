@@ -1,7 +1,7 @@
 * Markuss Krasovskis
 * Rihards Mitrevičs
 * Laimis Malatkovskis
-* Eduards Żeiris
+* Eduards Žeiris
 * Gustavs Kulvelis
 * Arvils Mertens
 * Oskars Ozols
