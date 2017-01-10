@@ -1,5 +1,4 @@
-Kalendārais plāns
+Katru piektdienu informātikas kabinetā no 16.00-18.00
 
-[Pamatvērtības](http://fll.robotiem.lv/pamatvertibas)
+Kalendārais plāns labajā pusē sadaļās.
 
-Video no Youtube.
