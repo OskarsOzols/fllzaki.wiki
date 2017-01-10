@@ -1,18 +1,18 @@
-Dokumentētāji:
+Dokumentētāji - veiks pierakstus GitHub lapā par projektu, idejām, plāniem un rezultātiem.
 
-Testētāji:
+Testētāji - pārbaudīs jau izveidotās robotu misijas.
 
-Programmētāji:
+Programmētāji - programmēs robota uzvedību misiju veikšanai.
 
-Inženieri: 
+Inženieri - meklēs risinājumus (oriģinālos, youtube, interneta), kā robots varētu veikt kādu darbu.
 
-Mantzinis: 
+Mantzinis - atnesīs/aiznesīs lego kastes. Rūpēsies, lai nepazūd detaļas un citi komandas dalībnieki saudzīgi izturas ar detaļām.
 
-Projekts:
+Projekts - izpētīs projektam izvirzītās prasības, organizēs dalībniekus, meklēs idejas un veidos priekšnesumu sacensību Projekta sadaļai.
 
-Vērtību turētājs:
+Vērtību turētājs - lieliski pārzinās Pamatvērtību un atgādinās citiem, ja kāds tās būs piemirsis un neievēros.
 
-Tērpi/dizains: 
+Tērpi/dizains - Projekta sadaļā domās par vienotu noformējumu, Robotu sadaļā rūpēsies par dizainiski interesantu robotu izveidi.
 
-Video/pieraksti/foto:
+Video/pieraksti/foto - veidos pierakstus par pulciņa iknedēļas notikumiem, fotogrāfēs, filmēs, montēs, liks internetā saturu.
 
