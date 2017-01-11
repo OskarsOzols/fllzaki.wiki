@@ -6,7 +6,8 @@
 6. Arvils Mertens
 7. Raivis Villa
 8. Rauls Kristiāns Pudnieks
-9. Armands Maslovskis*
-10. Oskars Ozols*
+9. Sergejs Grigorjevs
+10. Armands Maslovskis*
+11. Oskars Ozols*
 
 *pasniedzēji
