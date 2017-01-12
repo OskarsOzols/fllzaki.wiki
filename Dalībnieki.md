@@ -8,7 +8,8 @@
 8. Rauls Kristiāns Pudnieks (4.klase)
 9. Sergejs Grigorjevs (2a.klase)
 10. Regnārs Kļaviņš (5.klase)
-11. Armands Maslovskis*
-12. Oskars Ozols*
+11. Kristers Krīgers (6.klase)
+12. Armands Maslovskis*
+13. Oskars Ozols*
 
 *pasniedzēji
