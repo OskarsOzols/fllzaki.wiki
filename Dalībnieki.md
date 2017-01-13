@@ -8,7 +8,7 @@
 8. Rauls Kristiāns Pudnieks (4.klase)
 9. Sergejs Grigorjevs (2a.klase)
 10. Regnārs Kļaviņš (5.klase)
-11. Kristers Krīgers (6.klase)
+11. Kristers Krīgers (6.klase)Kristerooo
 12. Markuss Graudiņš (5.klase)
 13. Armands Maslovskis*
 14. Oskars Ozols*
