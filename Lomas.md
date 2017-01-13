@@ -6,7 +6,7 @@ Programmētāji - programmēs robota uzvedību misiju veikšanai.
 
 Inženieri - meklēs risinājumus (oriģinālos, youtube, interneta), kā robots varētu veikt kādu darbu.
 
-Mantzinis - atnesīs/aiznesīs lego kastes. Rūpēsies, lai nepazūd detaļas un citi komandas dalībnieki saudzīgi izturas ar detaļām.
+Mantzinis - atnesīs/aiznesīs lego kastes. Rūpēsies, lai nepazūd detaļas un citi komandas dalībnieki saudzīgi izturas ar detaļām. (Sergejs)
 
 Projekts - izpētīs projektam izvirzītās prasības, organizēs dalībniekus, meklēs idejas un veidos priekšnesumu sacensību Projekta sadaļai. (Rihards, Ričards)
 
