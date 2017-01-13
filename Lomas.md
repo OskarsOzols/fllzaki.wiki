@@ -14,5 +14,5 @@ Vērtību turētājs - lieliski pārzinās Pamatvērtību un atgādinās citiem,
 
 Tērpi/dizains - Projekta sadaļā domās par vienotu noformējumu, Robotu sadaļā rūpēsies par dizainiski interesantu robotu izveidi.
 
-Video/pieraksti/foto - veidos pierakstus par pulciņa iknedēļas notikumiem, fotogrāfēs, filmēs, montēs, liks internetā saturu.
+Video/pieraksti/foto - veidos pierakstus par pulciņa iknedēļas notikumiem, fotogrāfēs, filmēs, montēs, liks internetā saturu. (Kristers)
 
