@@ -9,7 +9,8 @@
 9. Sergejs Grigorjevs (2a.klase)
 10. Regnārs Kļaviņš (5.klase)
 11. Kristers Krīgers (6.klase)
-12. Armands Maslovskis*
-13. Oskars Ozols*
+12. Markuss Graudiņš
+13. Armands Maslovskis*
+14. Oskars Ozols*
 
 *pasniedzēji
