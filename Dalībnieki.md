@@ -1,7 +1,7 @@
 1. Markuss Krasovskis (6.klase)
 2. Rihards Mitrevičs (5.klase)
 3. Laimis Malatkovskis (5.klase)
-4. Eduards Žeiris (6.klase) (edimundos)
+4. Eduards Žeiris (9.klase) (edimundos)
 5. Gustavs Kulvelis (3a.klase)
 6. Arvils Mertens (4.klase)
 7. Raivis Villa (3a.klase)
