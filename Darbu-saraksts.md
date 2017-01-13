@@ -1,6 +1,6 @@
 - [x] Instalēt Lego MindMasters programmatūru uz portatīvajiem datoriem => informātikas skolotājai
 - [ ] Iepazīstināšana ar Projektu =>  
-- [ ] Galda rāmis => darbmācības skolotājs
+- [ ] Galda rāmis => darbmācības skolotājs, Eduards, Nils
 - [ ] Pamatvērtību plakāts => visa komanda
 - [ ] Lomu sadale 
 - [ ] Komandas nosaukums
