@@ -3,6 +3,6 @@
 - [ ] Iepazīstināšana ar Projektu =>  Rihards, Ričards
 - [ ] Galda rāmis => darbmācības skolotājs, Eduards, Nils
 - [ ] Pamatvērtību plakāts => visa komanda
-- [ ] Lomu sadale 
+- [ ] Lomu sadale => visa komanda
 - [ ] Komandas reģistrācija Latvijas līgā => Oskars
-- [ ] Dalībniekiem izveidoti GitHub konti
+- [ ] Dalībniekiem izveidoti GitHub konti => visa komanda
