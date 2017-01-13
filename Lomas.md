@@ -1,4 +1,4 @@
-Dokumentētāji - veiks pierakstus GitHub lapā par projektu, idejām, plāniem un rezultātiem.
+Dokumentētāji - veiks pierakstus GitHub lapā par projektu, idejām, plāniem un rezultātiem. (Markuss)
 
 Testētāji - pārbaudīs jau izveidotās robotu misijas.
 
