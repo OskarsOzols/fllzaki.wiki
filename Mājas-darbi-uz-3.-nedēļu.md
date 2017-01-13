@@ -1,0 +1,4 @@
+- [ ] Galda rāmis (Eduards, Nils)
+- [ ] Info par Projektu (Rihards, Ričards)
+- [ ] Salikt foto/video par 2. nodarbību (Kristers)
+- [ ] Komandas īpašība - (visiem, kas vēl nepiedalījās plakāta radīšanā)
