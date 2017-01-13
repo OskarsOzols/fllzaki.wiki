@@ -8,7 +8,7 @@ Inženieri - meklēs risinājumus (oriģinālos, youtube, interneta), kā robots
 
 Mantzinis - atnesīs/aiznesīs lego kastes. Rūpēsies, lai nepazūd detaļas un citi komandas dalībnieki saudzīgi izturas ar detaļām.
 
-Projekts - izpētīs projektam izvirzītās prasības, organizēs dalībniekus, meklēs idejas un veidos priekšnesumu sacensību Projekta sadaļai.
+Projekts - izpētīs projektam izvirzītās prasības, organizēs dalībniekus, meklēs idejas un veidos priekšnesumu sacensību Projekta sadaļai. (Rihards, Ričards)
 
 Vērtību turētājs - lieliski pārzinās Pamatvērtību un atgādinās citiem, ja kāds tās būs piemirsis un neievēros.
 
