@@ -1,4 +1,4 @@
-1. Markuss Krasovskis (6.klase)
+1. Markuss Krasovskis (6.klase)(MARKUBOT)
 2. Rihards Mitrevičs (5.klase)
 3. Laimis Malatkovskis (5.klase)
 4. Eduards Žeiris (6.klase) (edimundos)
