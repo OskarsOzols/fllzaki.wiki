@@ -1,5 +1,5 @@
- [ ] Galda rāmis (Eduards, Nils)
+- [ ] Galda rāmis (Eduards, Nils)
 
- [ ]  Info par projektu (Krišs, Rihards, Ričards)
+- [ ]  Info par projektu (Krišs, Rihards, Ričards)
 
- [ ]  Vai var braukt uz sacensībām Valkā 4,5 Martā.+ vecāku atļauja
+- [ ]  Vai var braukt uz sacensībām Valkā 4,5 Martā.+ vecāku atļauja
