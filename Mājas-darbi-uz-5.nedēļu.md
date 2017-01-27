@@ -1,1 +1,1 @@
- Galda rāmis (Eduards, Nils)
+- [ ] Galda rāmis (Eduards, Nils)
